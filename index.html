@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalayan Voyaging | Discover Nepal's Majestic Mountains</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="mountain-loader">
+                <svg viewBox="0 0 100 50" class="mountain-svg">
+                    <polygon points="50,5 80,45 20,45" class="mountain-peak"/>
+                    <polygon points="30,20 50,45 10,45" class="mountain-side"/>
+                    <polygon points="70,25 90,45 50,45" class="mountain-back"/>
+                </svg>
+            </div>
+            <p class="loading-text">Ascending to the Himalayas...</p>
+        </div>
+    </div>
+
+    <!-- Cursor follower -->
+    <div class="cursor-follower"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="logo.png.png" alt="Himalayan Voyaging" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#packages" class="nav-link">Packages</a></li>
+                <li><a href="#experiences" class="nav-link">Experiences</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-outline">Sign In</button>
+                <button class="btn-primary">Book Now</button>
+            </div>
+            <button class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="floating-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <span class="badge-dot"></span>
+                Nepal's Premier Trekking Experience
+            </div>
+            <h1 class="hero-title" data-aos="fade-up">
+                <span class="title-line">Journey Through</span>
+                <span class="title-line gradient-text">The Roof of</span>
+                <span class="title-line">The World</span>
+            </h1>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                Embark on life-changing adventures through ancient trails, sacred peaks, 
+                and mystical landscapes. Experience the majesty of the Himalayas with expert guides.
+            </p>
+            <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+                <button class="btn-primary btn-large">
+                    <span>Explore Adventures</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="btn-glass btn-large">
+                    <i class="fas fa-play"></i>
+                    <span>Watch Story</span>
+                </button>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="600">
+                <div class="stat">
+                    <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="8848">0</span><span class="stat-suffix">m</span>
+                    <span class="stat-label">Highest Peak</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="5000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Happy Trekkers</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to Explore</span>
+            <div class="scroll-indicator">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+        <div class="hero-mountain-overlay"></div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="destinations">
+        <div class="section-header">
+            <span class="section-tag" data-aos="fade-up">Popular Destinations</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+                Explore Nepal's <span class="gradient-text">Hidden Gems</span>
+            </h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                From towering peaks to serene valleys, discover the diverse landscapes that make Nepal a trekker's paradise
+            </p>
+        </div>
+        
+        <div class="destinations-grid">
+            <div class="destination-card large" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80" alt="Everest Base Camp">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Most Popular</span>
+                    <h3>Everest Base Camp</h3>
+                    <p>Stand at the foot of the world's highest peak</p>
+                    <div class="card-meta">
+                        <span><i class="fas fa-mountain"></i> 5,364m</span>
+                        <span><i class="fas fa-clock"></i> 14 Days</span>
+                    </div>
+                </div>
+                <div class="card-hover-content">
+                    <p>Trek through Sherpa villages, cross suspension bridges, and witness breathtaking views of Everest, Lhotse, and Nuptse.</p>
+                    <button class="btn-outline-light">View Trek</button>
+                </div>
+            </div>
+
+            <div class="destination-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=600&q=80" alt="Annapurna Circuit">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Classic Trek</span>
+                    <h3>Annapurna Circuit</h3>
+                    <p>The world's most diverse trek</p>
+                    <div class="card-meta">
+                        <span><i class="fas fa-mountain"></i> 5,416m</span>
+                        <span><i class="fas fa-clock"></i> 18 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1571401835393-8c5f35328320?w=600&q=80" alt="Langtang Valley">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Hidden Valley</span>
+                    <h3>Langtang Valley</h3>
+                    <p>Valley of glaciers and yaks</p>
+                    <div class="card-meta">
+                        <span><i class="fas fa-mountain"></i> 4,984m</span>
+                        <span><i class="fas fa-clock"></i> 10 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1486911278844-a81c5267e227?w=600&q=80" alt="Upper Mustang">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Forbidden Kingdom</span>
+                    <h3>Upper Mustang</h3>
+                    <p>Ancient Tibetan culture preserved</p>
+                    <div class="card-meta">
+                        <span><i class="fas fa-mountain"></i> 3,850m</span>
+                        <span><i class="fas fa-clock"></i> 12 Days</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1494500764479-0c8f2919a3d8?w=600&q=80" alt="Manaslu Circuit">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Off the Beaten Path</span>
+                    <h3>Manaslu Circuit</h3>
+                    <p>Remote wilderness adventure</p>
+                    <div class="card-meta">
+                        <span><i class="fas fa-mountain"></i> 5,160m</span>
+                        <span><i class="fas fa-clock"></i> 16 Days</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="packages-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        <div class="section-header">
+            <span class="section-tag" data-aos="fade-up">Tour Packages</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+                Curated <span class="gradient-text">Adventure Packages</span>
+            </h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                Choose from our carefully crafted packages designed to give you the ultimate Himalayan experience
+            </p>
+        </div>
+
+        <div class="packages-filter" data-aos="fade-up" data-aos-delay="300">
+            <button class="filter-btn active" data-filter="all">All Packages</button>
+            <button class="filter-btn" data-filter="trekking">Trekking</button>
+            <button class="filter-btn" data-filter="expedition">Expedition</button>
+            <button class="filter-btn" data-filter="cultural">Cultural</button>
+            <button class="filter-btn" data-filter="adventure">Adventure</button>
+        </div>
+
+        <div class="packages-grid">
+            <!-- Package 1 -->
+            <div class="package-card" data-category="trekking" data-aos="fade-up" data-aos-delay="100">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80" alt="Everest Base Camp Trek">
+                    <div class="package-badge bestseller">Bestseller</div>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="package-content">
+                    <div class="package-header">
+                        <span class="package-category">Trekking</span>
+                        <div class="package-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="reviews">(324 reviews)</span>
+                        </div>
+                    </div>
+                    <h3 class="package-title">Everest Base Camp Trek</h3>
+                    <p class="package-desc">The classic journey to the base of the world's highest mountain through Sherpa villages and stunning landscapes.</p>
+                    <div class="package-features">
+                        <span><i class="fas fa-calendar-alt"></i> 14 Days</span>
+                        <span><i class="fas fa-users"></i> Max 12</span>
+                        <span><i class="fas fa-signal"></i> Moderate</span>
+                    </div>
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$1,450</span>
+                            <span class="price-per">/person</span>
+                        </div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Package 2 -->
+            <div class="package-card" data-category="trekking" data-aos="fade-up" data-aos-delay="200">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=600&q=80" alt="Annapurna Circuit">
+                    <div class="package-badge featured">Featured</div>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="package-content">
+                    <div class="package-header">
+                        <span class="package-category">Trekking</span>
+                        <div class="package-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="reviews">(256 reviews)</span>
+                        </div>
+                    </div>
+                    <h3 class="package-title">Annapurna Circuit Adventure</h3>
+                    <p class="package-desc">Experience diverse landscapes from subtropical forests to high-altitude desert crossing Thorong La Pass.</p>
+                    <div class="package-features">
+                        <span><i class="fas fa-calendar-alt"></i> 18 Days</span>
+                        <span><i class="fas fa-users"></i> Max 10</span>
+                        <span><i class="fas fa-signal"></i> Challenging</span>
+                    </div>
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$1,650</span>
+                            <span class="price-per">/person</span>
+                        </div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Package 3 -->
+            <div class="package-card" data-category="expedition" data-aos="fade-up" data-aos-delay="300">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" alt="Island Peak Climbing">
+                    <div class="package-badge">Premium</div>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="package-content">
+                    <div class="package-header">
+                        <span class="package-category">Expedition</span>
+                        <div class="package-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="reviews">(89 reviews)</span>
+                        </div>
+                    </div>
+                    <h3 class="package-title">Island Peak Climbing</h3>
+                    <p class="package-desc">Combine the EBC trek with a summit attempt on Island Peak (6,189m), perfect for aspiring mountaineers.</p>
+                    <div class="package-features">
+                        <span><i class="fas fa-calendar-alt"></i> 20 Days</span>
+                        <span><i class="fas fa-users"></i> Max 8</span>
+                        <span><i class="fas fa-signal"></i> Difficult</span>
+                    </div>
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$2,850</span>
+                            <span class="price-per">/person</span>
+                        </div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Package 4 -->
+            <div class="package-card" data-category="cultural" data-aos="fade-up" data-aos-delay="400">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1558799401-1dcba79834c2?w=600&q=80" alt="Kathmandu Valley Heritage">
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="package-content">
+                    <div class="package-header">
+                        <span class="package-category">Cultural</span>
+                        <div class="package-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="reviews">(198 reviews)</span>
+                        </div>
+                    </div>
+                    <h3 class="package-title">Kathmandu Valley Heritage</h3>
+                    <p class="package-desc">Explore UNESCO World Heritage sites, ancient temples, and experience vibrant Nepali culture.</p>
+                    <div class="package-features">
+                        <span><i class="fas fa-calendar-alt"></i> 5 Days</span>
+                        <span><i class="fas fa-users"></i> Max 15</span>
+                        <span><i class="fas fa-signal"></i> Easy</span>
+                    </div>
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$550</span>
+                            <span class="price-per">/person</span>
+                        </div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Package 5 -->
+            <div class="package-card" data-category="adventure" data-aos="fade-up" data-aos-delay="500">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&q=80" alt="Jungle Safari">
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="package-content">
+                    <div class="package-header">
+                        <span class="package-category">Adventure</span>
+                        <div class="package-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="reviews">(167 reviews)</span>
+                        </div>
+                    </div>
+                    <h3 class="package-title">Chitwan Jungle Safari</h3>
+                    <p class="package-desc">Wildlife adventure in Chitwan National Park - spot rhinos, tigers, elephants in their natural habitat.</p>
+                    <div class="package-features">
+                        <span><i class="fas fa-calendar-alt"></i> 4 Days</span>
+                        <span><i class="fas fa-users"></i> Max 10</span>
+                        <span><i class="fas fa-signal"></i> Easy</span>
+                    </div>
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$380</span>
+                            <span class="price-per">/person</span>
+                        </div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Package 6 -->
+            <div class="package-card" data-category="trekking" data-aos="fade-up" data-aos-delay="600">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1486911278844-a81c5267e227?w=600&q=80" alt="Upper Mustang">
+                    <div class="package-badge">Exclusive</div>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="package-content">
+                    <div class="package-header">
+                        <span class="package-category">Trekking</span>
+                        <div class="package-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="reviews">(112 reviews)</span>
+                        </div>
+                    </div>
+                    <h3 class="package-title">Upper Mustang Expedition</h3>
+                    <p class="package-desc">Journey to the forbidden kingdom with its ancient caves, monasteries and Tibetan Buddhist culture.</p>
+                    <div class="package-features">
+                        <span><i class="fas fa-calendar-alt"></i> 12 Days</span>
+                        <span><i class="fas fa-users"></i> Max 10</span>
+                        <span><i class="fas fa-signal"></i> Moderate</span>
+                    </div>
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$1,950</span>
+                            <span class="price-per">/person</span>
+                        </div>
+                        <button class="btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="packages-cta" data-aos="fade-up">
+            <button class="btn-outline btn-large">
+                View All Packages
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section id="experiences" class="experiences">
+        <div class="section-header">
+            <span class="section-tag" data-aos="fade-up">Unique Experiences</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+                Beyond <span class="gradient-text">Trekking</span>
+            </h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                Immerse yourself in authentic Himalayan experiences that go beyond the trail
+            </p>
+        </div>
+
+        <div class="experiences-container">
+            <div class="experience-item" data-aos="fade-right">
+                <div class="experience-number">01</div>
+                <div class="experience-content">
+                    <div class="experience-icon">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <h3>Monastery Retreats</h3>
+                    <p>Experience meditation and Buddhist teachings in ancient monasteries perched on mountain slopes.</p>
+                </div>
+                <div class="experience-image">
+                    <img src="https://images.unsplash.com/photo-1570804006813-e9b6e8a3c4d0?w=400&q=80" alt="Monastery">
+                </div>
+            </div>
+
+            <div class="experience-item reverse" data-aos="fade-left">
+                <div class="experience-number">02</div>
+                <div class="experience-content">
+                    <div class="experience-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Homestay Experience</h3>
+                    <p>Live with local families, learn traditional cooking, and experience authentic Nepali hospitality.</p>
+                </div>
+                <div class="experience-image">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400&q=80" alt="Homestay">
+                </div>
+            </div>
+
+            <div class="experience-item" data-aos="fade-right">
+                <div class="experience-number">03</div>
+                <div class="experience-content">
+                    <div class="experience-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Photography Tours</h3>
+                    <p>Capture stunning Himalayan landscapes with expert photographers guiding you to the best viewpoints.</p>
+                </div>
+                <div class="experience-image">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80" alt="Photography">
+                </div>
+            </div>
+
+            <div class="experience-item reverse" data-aos="fade-left">
+                <div class="experience-number">04</div>
+                <div class="experience-content">
+                    <div class="experience-icon">
+                        <i class="fas fa-helicopter"></i>
+                    </div>
+                    <h3>Helicopter Tours</h3>
+                    <p>Soar above the Himalayas for breathtaking aerial views of Everest and surrounding peaks.</p>
+                </div>
+                <div class="experience-image">
+                    <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=400&q=80" alt="Helicopter Tour">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="why-us-bg"></div>
+        <div class="section-header">
+            <span class="section-tag" data-aos="fade-up">Why Choose Us</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+                Your Journey, <span class="gradient-text">Our Expertise</span>
+            </h2>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Safety First</h3>
+                <p>Certified guides, proper equipment, and comprehensive insurance for worry-free adventures.</p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Expert Guides</h3>
+                <p>Local Sherpa guides with decades of experience and deep knowledge of the mountains.</p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Eco-Friendly</h3>
+                <p>Sustainable practices that protect the pristine Himalayan environment for future generations.</p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h3>Community Support</h3>
+                <p>We give back to local communities through education and healthcare initiatives.</p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="feature-icon">
+                    <i class="fas fa-medal"></i>
+                </div>
+                <h3>Quality Assured</h3>
+                <p>Government registered company with excellent reviews and repeat customers.</p>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>24/7 Support</h3>
+                <p>Round-the-clock assistance before, during, and after your adventure.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="section-header">
+            <span class="section-tag" data-aos="fade-up">Testimonials</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+                Stories from <span class="gradient-text">Fellow Trekkers</span>
+            </h2>
+        </div>
+
+        <div class="testimonials-slider" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-track">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"The Everest Base Camp trek was a life-changing experience. The guides were incredible, and the organization was flawless. I felt safe and supported every step of the way."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="John Smith">
+                        <div class="author-info">
+                            <h4>John Smith</h4>
+                            <span>USA • EBC Trek 2024</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"The Annapurna Circuit exceeded all my expectations. The diverse landscapes, from rice paddies to high-altitude desert, were breathtaking. Highly recommend!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah Johnson">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>UK • Annapurna Circuit 2024</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"Summit of Island Peak was my dream come true. The team's expertise and encouragement made the impossible feel achievable. Forever grateful!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Michael Chen">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Australia • Island Peak 2024</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots"></div>
+                <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-images" data-aos="fade-right">
+                <div class="about-image main">
+                    <img src="https://images.unsplash.com/photo-1529963183134-61a90db47eaf?w=600&q=80" alt="Himalayan Guide">
+                </div>
+                <div class="about-image secondary">
+                    <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=400&q=80" alt="Trekking Team">
+                </div>
+                <div class="about-badge">
+                    <span class="badge-number">15+</span>
+                    <span class="badge-text">Years of Excellence</span>
+                </div>
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <span class="section-tag">About Us</span>
+                <h2 class="section-title">
+                    Crafting <span class="gradient-text">Himalayan Dreams</span> Since 2010
+                </h2>
+                <p class="about-text">
+                    Himalayan Voyaging was born from a passion for the mountains and a desire to share Nepal's incredible beauty with the world. Founded by experienced mountaineers and local Sherpas, we bring together decades of expertise to create unforgettable adventures.
+                </p>
+                <p class="about-text">
+                    Our team consists of certified guides, expert porters, and dedicated support staff who are committed to making your journey safe, comfortable, and transformative. We believe in responsible tourism that benefits local communities while preserving the pristine Himalayan environment.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Government Licensed</span>
+                    </div>
+                    <div class="highlight">
+                        <i class="fas fa-check-circle"></i>
+                        <span>TAAN Member</span>
+                    </div>
+                    <div class="highlight">
+                        <i class="fas fa-check-circle"></i>
+                        <span>NMA Certified</span>
+                    </div>
+                </div>
+                <button class="btn-primary btn-large">
+                    Learn More About Us
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="section-header">
+            <span class="section-tag" data-aos="fade-up">Gallery</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+                Captured <span class="gradient-text">Moments</span>
+            </h2>
+        </div>
+        <div class="gallery-grid" data-aos="fade-up" data-aos-delay="200">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80" alt="Everest">
+                <div class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=600&q=80" alt="Mountains">
+                <div class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Sunrise">
+                <div class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=600&q=80" alt="Peak">
+                <div class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item large">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Panorama">
+                <div class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1486911278844-a81c5267e227?w=600&q=80" alt="Village">
+                <div class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">
+                    Start Your <span class="gradient-text">Adventure</span>
+                </h2>
+                <p>Ready to explore the Himalayas? Get in touch with our team to plan your perfect adventure.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Visit Us</h4>
+                            <p>Thamel, Kathmandu<br>Nepal 44600</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Call Us</h4>
+                            <p>+977-1-4123456<br>+977-9841234567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email Us</h4>
+                            <p>info@himalayanvoyaging.com<br>booking@himalayanvoyaging.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper" data-aos="fade-left">
+                <form class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select id="interest" required>
+                            <option value="" disabled selected></option>
+                            <option value="trekking">Trekking</option>
+                            <option value="expedition">Expedition</option>
+                            <option value="cultural">Cultural Tour</option>
+                            <option value="adventure">Adventure Activities</option>
+                            <option value="custom">Custom Package</option>
+                        </select>
+                        <label for="interest">Interested In</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large btn-full">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content" data-aos="fade-up">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get exclusive offers, travel tips, and inspiring stories from the Himalayas</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="logo.png.png" alt="Himalayan Voyaging" class="logo-img footer-logo-img">
+                    </a>
+                    <p>Your trusted partner for Himalayan adventures since 2010. We craft unforgettable journeys through Nepal's majestic mountains.</p>
+                    <div class="footer-certifications">
+                        <img src="https://via.placeholder.com/60x40?text=TAAN" alt="TAAN">
+                        <img src="https://via.placeholder.com/60x40?text=NMA" alt="NMA">
+                        <img src="https://via.placeholder.com/60x40?text=NTB" alt="NTB">
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Popular Treks</h4>
+                    <ul>
+                        <li><a href="#">Everest Base Camp</a></li>
+                        <li><a href="#">Annapurna Circuit</a></li>
+                        <li><a href="#">Langtang Valley</a></li>
+                        <li><a href="#">Upper Mustang</a></li>
+                        <li><a href="#">Manaslu Circuit</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Trekking Guide</a></li>
+                        <li><a href="#">Packing List</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Stay Connected</h4>
+                    <p>Follow us on social media for daily inspiration</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <p>&copy; 2026 Himalayan Voyaging. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
